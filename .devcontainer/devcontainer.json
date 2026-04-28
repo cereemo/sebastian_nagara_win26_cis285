@@ -7,7 +7,7 @@
     "build": {
         // Path is relative to the devcontainer.json file.
         "dockerfile": "dockerfile"
-    }
+    },
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
@@ -16,7 +16,7 @@
 	// "forwardPorts": [],
 
 	// Use 'postCreateCommand' to run commands after the container is created.
-	// "postCreateCommand": "uname -a",
+	 "postCreateCommand": "cd my-app && npm install"
 
 	// Configure tool-specific properties.
 	// "customizations": {},
