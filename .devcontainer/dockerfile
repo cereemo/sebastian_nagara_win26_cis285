@@ -1,5 +1,6 @@
 FROM mcr.microsoft.com/devcontainers/universal:5-linux
 # Install the xz-utils package
 RUN apt-get update
+WORKDIR my-app
 ENTRYPOINT npm install
 # when I ran npm install with run instead of entrypoint it bugged out, no idea why
